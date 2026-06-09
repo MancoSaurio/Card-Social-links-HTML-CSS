@@ -1,0 +1,98 @@
+:root {
+  --reen: hsl(75, 94%, 57%);
+
+  --White: hsl(0, 0%, 100%);
+
+  --Grey700: hsl(0, 0%, 20%);
+  --Grey800: hsl(0, 0%, 12%);
+  --Grey900: hsl(0, 0%, 8%);
+  --font: "Inter", sans-serif;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--Grey900);
+  font-size: 1.6rem;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  text-decoration: none;
+}
+.card-social {
+  padding-top: 4rem;
+  color: var(--White);
+  width: min(375px, 100%);
+  height: auto;
+  background-color: var(--Grey800);
+  text-align: center;
+  padding: 4.5rem 2.5rem;
+  border-radius: 2rem;
+}
+.card-social img {
+  border-radius: 50%;
+  margin: 0 auto;
+  margin: 6;
+  width: 10rem;
+}
+
+.name-card {
+  font-size: 2.8rem;
+  margin-top: 2.5rem;
+  font-weight: 700;
+}
+
+.name-city {
+  color: var(--reen);
+  font-size: 1.6rem;
+
+  margin: 1rem 0 2rem 0;
+}
+
+.description {
+  font-weight: 600;
+  margin: 0 0 2.5rem 0;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  row-gap: 1.5rem;
+}
+
+.hover-social-links {
+  color: var(--White);
+  display: block;
+  background-color: var(--Grey700);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  transition: 0.3s;
+}
+
+.hover-social-links:hover {
+  background-color: var(--reen);
+  font-weight: 900;
+  color: var(--Grey900);
+}
